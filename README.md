@@ -1,5 +1,9 @@
 # bulletml-dodge
 
+A sibling repository of [Archipelago-CC](https://github.com/PeerInfinity/Archipelago-CC), which includes it as a git submodule
+for its Noiz2sa substrate. **AI disclosure:** the code and the documentation in this repository are predominantly
+AI-generated, written with [Claude Code](https://claude.ai/code).
+
 **Play it:** https://peerinfinity.github.io/bulletml-dodge/play.html — Kenta Cho's Noiz2sa (BSD), ported to
 the browser and verified frame by frame against a native build; press B to let the bot play (the G4 bot, in a Web Worker).
 
